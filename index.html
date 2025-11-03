@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYCUT'S - Barbería Inteligente</title>
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #111;
+      color: #fff;
+    }
+
+    header {
+      background-color: #000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: #d4af37;
+      font-size: 24px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    section {
+      padding: 100px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 120px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      color: #d4af37;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #ccc;
+    }
+
+    .services, .cuts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background-color: #222;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #ccc;
+      font-size: 15px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    input, select, textarea {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #d4af37;
+      color: #000;
+      font-weight: bold;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #fff;
+    }
+
+    footer {
+      background-color: #000;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      color: #ccc;
+    }
+
+    footer a {
+      color: #d4af37;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SKYCUT'S</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#cortes">Cortes</a>
+      <a href="#reserva">Reserva</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <img src="https://i.pinimg.com/originals/14/ab/40/14ab4096e5a7b465d54591f5000da64a.png" alt="Interior de la barbería SKYCUT’S">
+    <h2>Bienvenido a SKYCUT'S</h2>
+    <p>La barbería inteligente ubicada en el <strong>Colegio Montessori de Villa</strong>.</p>
+    <p>Disfruta del servicio <strong>premium con zona de juegos Play</strong> mientras esperas tu turno.</p>
+  </section>
+
+  <section id="servicios">
+    <h2 style="color:#d4af37; text-align:center;">Nuestros Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <img src="https://i.pinimg.com/474x/05/c4/a7/05c4a7404b8a1ce8c9ed29cbb2bffa6f.jpg" alt="Corte clásico">
+        <h3>Corte Clásico</h3>
+        <p>El estilo tradicional, perfecto para cualquier ocasión.</p>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/originals/bc/8d/c0/bc8dc0d114ccd7d9891e72f13275e907.jpg" alt="Fade moderno">
+        <h3>Fade Moderno</h3>
+        <p>Degradados precisos con máquina profesional.</p>
+      </div>
+      <div class="card">
+        <img src="https://www.educaciontrespuntocero.com/wp-content/uploads/2023/01/juegos-de-mesa-mas-vendidos-copia.jpg" alt="Servicio premium con Play">
+        <h3>Premium con Play</h3>
+        <p>Juega mientras esperas. ¡Relájate y disfruta la experiencia SKYCUT’S!</p>
+      </div>
+      <div class="card">
+        <img src="https://www.shutterstock.com/image-photo/hairdresser-applying-shaving-foam-on-600nw-2349861861.jpg" alt="Afeitado profesional">
+        <h3>Afeitado Profesional</h3>
+        <p>Con toalla caliente y productos de primera calidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cortes">
+    <h2 style="color:#d4af37; text-align:center;">Tipos de Cortes</h2>
+    <div class="cuts">
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtHApBqiwMYtWG_qCmkiUTA9q4HtqnZa3M8A&s" alt="Fade alto">
+        <h3>Fade Alto</h3>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/6b/6f/95/6b6f955ff9dbbb261270088d7840c533.jpg" alt="Mohicano">
+        <h3>Mohicano</h3>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/474x/1d/eb/65/1deb657e40dc8da25a0276e301062dc2.jpg" alt="Buzz Cut">
+        <h3>Buzz Cut</h3>
+      </div>
+      <div class="card">
+        <img src="https://cdn.shopify.com/s/files/1/0029/0868/4397/files/Short-Pompadour.webp?v=1754905431" alt="Pompadour">
+        <h3>Pompadour</h3>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/3c/36/d5/3c36d5b7e96cff3849b545371db819b9.jpg" alt="Corte con diseño">
+        <h3>Corte con Diseño</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="reserva">
+    <h2 style="color:#d4af37; text-align:center;">Reserva tu Cita</h2>
+    <form onsubmit="event.preventDefault(); alert('¡Tu cita ha sido reservada! Te contactaremos al número ingresado.');">
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="tel" placeholder="Número de teléfono" required>
+      <select required>
+        <option value="">Selecciona el servicio</option>
+        <option>Corte Clásico</option>
+        <option>Fade Moderno</option>
+        <option>Premium con Play</option>
+        <option>Afeitado</option>
+      </select>
+      <input type="date" required>
+      <textarea placeholder="Algún comentario adicional..."></textarea>
+      <button type="submit">Reservar</button>
+    </form>
+  </section>
+
+  <section id="contacto">
+    <h2 style="color:#d4af37; text-align:center;">Contáctanos</h2>
+    <p style="text-align:center; margin-top:10px;">
+      📍 <strong>Ubicación:</strong> Colegio Montessori de Villa <br>
+      📞 <strong>Teléfono:</strong> <a href="tel:950467597" style="color:#d4af37;">950 467 597</a> <br>
+      ✉️ <strong>Email:</strong> skycuts.barber@gmail.com
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 SKYCUT'S - Barbería Inteligente 💈</p>
+  </footer>
+
+</body>
+</html>
